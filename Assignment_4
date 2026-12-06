@@ -1,121 +1,112 @@
 
-# 1. Binomial Distribution vs Normal Distribution
+# Binomial Distribution vs Normal Distribution
 
-## 1.1 Binomial Distribution
+## 1. Binomial Distribution
 
 A **Binomial Distribution** is a discrete probability distribution that represents the number of successes in a fixed number of independent trials, where each trial has only two possible outcomes: success or failure.
 
 ### Conditions
-- Fixed number of trials (n).
-- Only two possible outcomes: success or failure.
-- Each trial is independent.
-- Probability of success (p) remains constant.
+- Fixed number of trials ($n$).
+- Two possible outcomes: success or failure.
+- Independent trials.
+- Constant probability of success ($p$).
 
-### Mathematical Formula
+### Probability Formula
 
 $$
 P(X=x)=\binom{n}{x}p^x(1-p)^{n-x}
 $$
 
-Where:
+### Parameters
 
-| Symbol | Meaning |
+| Symbol | Description |
 |:---:|---|
-| n | Total number of trials |
-| x | Number of successes |
-| p | Probability of success |
-| 1-p | Probability of failure |
-| C(n,x) | Number of combinations |
+| $n$ | Total number of trials |
+| $x$ | Number of successes |
+| $p$ | Probability of success |
+| $1-p$ | Probability of failure |
 
-### Example
+### Example: Coin Toss
 
-Suppose a fair coin is tossed 5 times. Find the probability of getting exactly 3 heads.
+A fair coin is tossed 5 times. Find the probability of getting exactly 3 heads.
 
 Given:
+- $n=5$
+- $x=3$
+- $p=0.5$
 
-- n = 5
-- x = 3
-- p = 0.5
-
-Using the formula:
+Solution:
 
 $$
 P(X=3)=\binom{5}{3}(0.5)^3(0.5)^2
 $$
 
 $$
-=10\times 0.125\times 0.25
+=10\times0.125\times0.25
 $$
 
 $$
 \boxed{P(X=3)=0.3125}
 $$
 
-Therefore, the probability of getting exactly 3 heads is **31.25%**.
+**Answer: 31.25%**
 
 ---
 
-## 1.2 Normal Distribution
+## 2. Normal Distribution
 
 A **Normal Distribution** is a continuous probability distribution in which data is symmetrically distributed around the mean, forming a bell-shaped curve.
 
 ### Characteristics
 
-1. It has a bell-shaped, symmetric curve.
+1. Bell-shaped and symmetric.
 2. Mean = Median = Mode.
-3. Total area under the curve is equal to 1.
+3. Total area under the curve is 1.
 4. Approximately 68% of data lies within 1 standard deviation.
 5. Approximately 95% lies within 2 standard deviations.
 6. Approximately 99.7% lies within 3 standard deviations.
 
-### Mathematical Formula (PDF)
+### Probability Density Function (PDF)
 
 $$
 f(x)=\frac{1}{\sigma\sqrt{2\pi}}
 e^{-\frac{(x-\mu)^2}{2\sigma^2}}
 $$
 
-Where:
+### Parameters
 
-| Symbol | Meaning |
+| Symbol | Description |
 |:---:|---|
-| x | Variable value |
-| μ | Mean |
-| σ | Standard deviation |
-| π | Mathematical constant (3.14159...) |
-| e | Euler's number (2.71828...) |
+| $x$ | Variable value |
+| $\mu$ | Mean |
+| $\sigma$ | Standard deviation |
+| $\pi$ | Mathematical constant |
+| $e$ | Euler's number |
 
-### Example
+### Empirical Rule (68-95-99.7 Rule)
 
-Suppose the heights of students follow a normal distribution with:
-
-- Mean (μ) = 170 cm
-- Standard deviation (σ) = 10 cm
-
-The normal distribution is centered around 170 cm, with most students' heights falling relatively close to the mean.
-
-### Empirical Rule (68–95–99.7 Rule)
-
-| Range | Percentage of Data |
+| Range | Percentage |
 |---|---:|
-| μ ± 1σ | 68% |
-| μ ± 2σ | 95% |
-| μ ± 3σ | 99.7% |
+| $\mu\pm1\sigma$ | 68% |
+| $\mu\pm2\sigma$ | 95% |
+| $\mu\pm3\sigma$ | 99.7% |
 
 ---
 
-## 1.3 Difference Between Binomial and Normal Distribution
+## 3. Differences Between Binomial and Normal Distribution
 
-| Basis | Binomial Distribution | Normal Distribution |
+| Basis | Binomial | Normal |
 |---|---|---|
 | Type | Discrete | Continuous |
-| Values | Countable values | Any real value in an interval |
-| Parameters | n and p | μ and σ |
-| Shape | Usually not symmetric | Bell-shaped and symmetric |
-| Outcomes | Success or failure per trial | Continuous measurements |
-| Application | Number of successful attempts | Heights, weights, marks |
-| Probability | Calculated for individual values | Calculated over intervals |
+| Values | Countable | Continuous range |
+| Parameters | $n,p$ | $\mu,\sigma$ |
+| Shape | May be symmetric or skewed | Bell-shaped |
+| Application | Number of successes | Heights, weights, marks |
+| Probability | Individual outcomes | Intervals |
 
 ### Conclusion
 
-Binomial distribution is used when we count the number of successes in a fixed number of independent trials, whereas normal distribution is used for continuous data that follows a bell-shaped pattern. For sufficiently large n and when np and n(1-p) are sufficiently large, the binomial distribution can be approximated by a normal distribution.
+Binomial distribution is used to calculate the number of successes in a fixed number of independent trials, whereas normal distribution is used to represent continuous data that follows a bell-shaped pattern.
+
+A binomial distribution can be approximated by a normal distribution when the sample size is sufficiently large and both $np$ and $n(1-p)$ are sufficiently large.
+  
