@@ -6,30 +6,6 @@
   <img src="https://img.shields.io/badge/Status-Ongoing-success?style=for-the-badge" />
 </p>
 
-## 📖 About
-
-This repository contains assignments and coursework completed as part of the **Data Science** subject.
-
-Each assignment is documented in a separate Markdown (`.md`) file, covering the required concepts, explanations, implementations, and results.
-
-## 📂 Assignments
-
-| S.N. | Assignment | Description |
-|:---:|:---|:---|
-| 01 | [Assignment 01](Assignment_1.md) |  Submitted |
-| 02 | [Assignment 02](Assignment_2.md) | Sumbitted |
-| 03 | [Assignment 03](Assignment_3.md) | Submitted |
-
-*More assignments will be added throughout the course.*
-
-## 🛠️ Tools & Technologies
-
-- Python
-- Jupyter Notebook / Google Colab
-- NumPy
-- Pandas
-- Matplotlib
-- Seaborn
 
 ## 👨‍🎓 Submitted By
 
